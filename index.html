@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ScrollTrigger Canvas Demo</title>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="nav-links">
+        <a href="#">Work</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="nav-logo">
+        <img src="/vite.svg" alt="Logo" />
+        <span>Canvas Scroll</span>
+      </div>
+      <div class="nav-actions">
+        <div class="button secondary"><a href="#">Login</a></div>
+        <div class="button primary"><a href="#">Get started</a></div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section hero" id="hero">
+        <canvas id="hero-canvas"></canvas>
+
+        <div class="hero-content">
+          <div class="header">
+            <h1>Craft better journeys with scroll-synced stories</h1>
+            <p class="label">Trusted by</p>
+            <div class="client-logos">
+              <div class="client-logo"><img src="https://placehold.co/120x48" alt="client" /></div>
+              <div class="client-logo"><img src="https://placehold.co/120x48" alt="client" /></div>
+              <div class="client-logo"><img src="https://placehold.co/120x48" alt="client" /></div>
+              <div class="client-logo"><img src="https://placehold.co/120x48" alt="client" /></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-container">
+          <div class="hero-image">
+            <img src="https://placehold.co/1024x640/png" alt="dashboard" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section outro">
+        <h1>Thanks for scrolling</h1>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
